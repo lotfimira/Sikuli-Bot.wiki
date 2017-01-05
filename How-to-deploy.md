@@ -1,11 +1,10 @@
 ## Requirements:
 git<br />
 java<br />
-python version 3 or later, with pip
-
-## Install PyGithub module for python
-open admin command prompt<br />
-run the command **pip install PyGithub**
+python version 3 or later, with pip<br />
+PyGithub module for python
+ open admin command prompt
+ run the command **pip install PyGithub**
 
 ## Set up your E:\ drive
 Many paths are hard-coded to use the E drive for storing temporary files.<br />
