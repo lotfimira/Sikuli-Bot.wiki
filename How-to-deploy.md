@@ -8,7 +8,7 @@
 - run the command "pip install PyGithub"
 
 ## Set up your E:\ drive
-Many paths are hard-coded to use the E drive for storing temporary files.\
+Many paths are hard-coded to use the E drive for storing temporary files.<br />
 If you don't have a E:\ drive or can't change your drive letter, let me know so we can fix this.
 
 ## Get Sikuli-Bot source code on the deployment machine
