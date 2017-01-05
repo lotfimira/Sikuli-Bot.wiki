@@ -19,7 +19,7 @@ Create a personal access token in the github account used by the bot.<br />
 https://help.github.com/articles/creating-an-access-token-for-command-line-use/<br />
 Copy the token in a text file "token.txt" and put it in the Sikuli-Bot folder.
 
-# SSH key for cloning Analyst sources
+## SSH key for cloning Analyst sources
 Create a new SSH key without passphrase. I repeat: NO PASSPHRASE.<br />
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/<br />
 Add the public key to the github account used by Sikuli-Bot.<br />
