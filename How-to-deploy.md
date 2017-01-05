@@ -33,6 +33,7 @@ PC 64 bits<br />
 License server host: **sbs2011** port: **31415**
 
 ### Geoscience Analyst
-A recent development build. FULL INSTALLER.
+A recent development build. FULL INSTALLER.<br />
+The Sikuli-Bot only test the patch installers to save time.
 
 
