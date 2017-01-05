@@ -30,6 +30,8 @@ Save the **id_rsa** and **id_rsa.pub** files in the folder **E:\application\gith
 ### ioGAS
 http://reflexnow.com/iogas/<br />
 PC 64 bits<br />
+or<br />
+Y:\Shared\Installers, Egnyte & VOIP How To Docs\_Installers\ioGas\6.0<br />
 License server host: **sbs2011** port: **31415**
 
 ### Geoscience Analyst
