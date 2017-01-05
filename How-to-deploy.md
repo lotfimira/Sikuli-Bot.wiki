@@ -33,6 +33,7 @@ License server host: **sbs2011** port: **31415**
 
 ### Geoscience Analyst
 A recent development build. FULL INSTALLER.<br />
+Y:\Shared\Scratch\_Autobuild\Insight<br />
 The Sikuli-Bot only test the patch installers to save time. Which is why you have to install the full installer once.
 
 
