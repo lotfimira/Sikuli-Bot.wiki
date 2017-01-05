@@ -3,12 +3,13 @@
 - java
 - python version 3 or later, with pip
 
-## install PyGithub module for python
+## Install PyGithub module for python
 - open admin command prompt
 - run the command "pip install PyGithub"
 
 ## Set up your E:\ drive
 Many paths are hard-coded to use the E drive for storing temporary files.
+
 If you don't have a E:\ drive or can't change your drive letter, let me know so we can fix this.
 
 ## Get Sikuli-Bot source code on the deployment machine
