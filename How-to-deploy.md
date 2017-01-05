@@ -5,7 +5,7 @@ python version 3 or later, with pip
 
 ## Install PyGithub module for python
 open admin command prompt<br />
-run the command "pip install PyGithub"
+run the command **pip install PyGithub**
 
 ## Set up your E:\ drive
 Many paths are hard-coded to use the E drive for storing temporary files.<br />
@@ -24,7 +24,7 @@ Create a new SSH key without passphrase. I repeat: NO PASSPHRASE.<br />
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/<br />
 Add the public key to the github account used by Sikuli-Bot.<br />
 https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/<br />
-Save the id_rsa and id_rsa.pub in the folder E:\application\github\.ssh
+Save the id_rsa and id_rsa.pub in the folder **E:\application\github\.ssh**
 
 
 
