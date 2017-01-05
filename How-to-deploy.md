@@ -1,8 +1,33 @@
-Requirements:
+# Requirements:
 - git
 - java
 - python version 3 or later, with pip
 
-install PyGithub module for python
+# install PyGithub module for python
 - open admin command prompt
 - run the command "pip install PyGithub"
+
+# Set up your E:\ drive
+Many paths are hard-coded to use the E drive for storing temporary files.
+If you don't have a E:\ drive or can't change your drive letter, let me know so we can fix this.
+
+# Get Sikuli-Bot source code on the deployment machine
+git clone + checkout
+
+# Personal access token for PyGithub
+Create a personal access token in the github account used by the bot.
+https://help.github.com/articles/creating-an-access-token-for-command-line-use/
+
+Copy the token in a text file "token.txt" and put it in the Sikuli-Bot folder.
+
+# SSH key for cloning Analyst sources
+Create a new SSH key without passphrase. I repeat: NO PASSPHRASE.
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
+
+Add the public key to the github account used by Sikuli-Bot.
+https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
+
+Save the id_rsa and id_rsa.pub in the folder E:
+
+
+
