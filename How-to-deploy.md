@@ -16,14 +16,14 @@ git clone + checkout
 
 ## Personal access token for PyGithub
 Create a personal access token in the github account used by the bot.<br />
-https://help.github.com/articles/creating-an-access-token-for-command-line-use/<br />
+https://help.github.com/articles/creating-an-access-token-for-command-line-use/<br /><br />
 Copy the token in a text file "token.txt" and put it in the Sikuli-Bot folder.
 
 ## SSH key for cloning Analyst sources
 Create a new SSH key without passphrase. I repeat: NO PASSPHRASE.<br />
-https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/<br />
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/<br /><br />
 Add the public key to the github account used by Sikuli-Bot.<br />
-https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/<br />
+https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/<br /><br />
 Save the id_rsa and id_rsa.pub in the folder **E:\application\github\.ssh**
 
 
