@@ -15,19 +15,16 @@ If you don't have a E:\ drive or can't change your drive letter, let me know so 
 git clone + checkout
 
 ## Personal access token for PyGithub
-Create a personal access token in the github account used by the bot.
-https://help.github.com/articles/creating-an-access-token-for-command-line-use/
-
+Create a personal access token in the github account used by the bot.<br />
+https://help.github.com/articles/creating-an-access-token-for-command-line-use/<br />
 Copy the token in a text file "token.txt" and put it in the Sikuli-Bot folder.
 
 # SSH key for cloning Analyst sources
-Create a new SSH key without passphrase. I repeat: NO PASSPHRASE.
-https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
-
-Add the public key to the github account used by Sikuli-Bot.
-https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
-
-Save the id_rsa and id_rsa.pub in the folder E:
+Create a new SSH key without passphrase. I repeat: NO PASSPHRASE.<br />
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/<br />
+Add the public key to the github account used by Sikuli-Bot.<br />
+https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/<br />
+Save the id_rsa and id_rsa.pub in the folder E:\application\github\.ssh
 
 
 
