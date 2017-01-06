@@ -26,6 +26,9 @@ Add the public key to the github account used by Sikuli-Bot.<br />
 https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/<br /><br />
 Save the **id_rsa** and **id_rsa.pub** files in the folder **E:\application\github\\.ssh**
 
+## Dev resources
+Copy **Y:\shared\dev\resources\Sikuli** folder to **E:\dev\resources\Sikuli**
+
 ## Install software required for testing Geoscience Analyst
 ### ioGAS
 Y:\Shared\Installers, Egnyte & VOIP How To Docs\_Installers\ioGas\6.0<br />
