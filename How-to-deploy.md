@@ -27,7 +27,8 @@ https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/<br
 Save the **id_rsa** and **id_rsa.pub** files in the folder **E:\application\github\\.ssh**
 
 ## Dev resources
-Copy **Y:\shared\dev\resources\Sikuli** folder to **E:\dev\resources\Sikuli**
+Copy **Y:\shared\dev\resources\Sikuli** folder to **E:\dev\resources\Sikuli**<br />
+Create an environment variable **DEVRESOURCES** and give it the value **E:\dev\resources**<br />
 
 ## Install software required for testing Geoscience Analyst
 ### ioGAS
