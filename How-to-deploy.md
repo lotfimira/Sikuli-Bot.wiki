@@ -30,6 +30,9 @@ Save the **id_rsa** and **id_rsa.pub** files in the folder **E:\application\gith
 Copy **Y:\shared\dev\resources\Sikuli** folder to **E:\dev\resources\Sikuli**<br />
 Create an environment variable **DEVRESOURCES** and give it the value **E:\dev\resources**<br />
 
+## Test files location
+Create an environment variable **INSIGHT_TEST_LOCATION** and give it the value **Y:\Shared\dev\Builds\Analyst\TestFiles**
+
 ## Install software required for testing Geoscience Analyst
 ### ioGAS
 Y:\Shared\Installers, Egnyte & VOIP How To Docs\_Installers\ioGas\6.0<br />
