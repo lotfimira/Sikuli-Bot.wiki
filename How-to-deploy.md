@@ -37,7 +37,7 @@ Create an environment variable **INSIGHT_TEST_LOCATION** and give it the value *
 
 ## Install software required for testing Geoscience Analyst
 ### ioGAS
-Y:\Shared\Installers, Egnyte & VOIP How To Docs\_Installers\ioGas\6.0<br />
+Y:\Shared\Installers, Egnyte & VOIP How To Docs\_Installers\ioGas\6.0\ 64 bits installer<br />
 License server host: **sbs2011** port: **31415**
 
 ### Geoscience Analyst
