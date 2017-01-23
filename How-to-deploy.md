@@ -2,6 +2,7 @@
 git<br />
 java<br />
 python version 3 or later, with pip
+curl<br />
 
 ## Install PyGithub module for python
 Open admin command prompt<br />
