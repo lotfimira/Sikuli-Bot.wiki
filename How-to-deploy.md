@@ -1,8 +1,8 @@
 ## Requirements:
 git<br />
 java<br />
-python version 3 or later, with pip
-curl<br />
+python version 3 or later, with pip<br />
+curl
 
 ## Install PyGithub module for python
 Open admin command prompt<br />
