@@ -35,6 +35,12 @@ Create an environment variable **DEVRESOURCES** and give it the value **E:\dev\r
 ## Test files location
 Create an environment variable **INSIGHT_TEST_LOCATION** and give it the value **Y:\Shared\dev\Builds\Analyst\TestFiles**
 
+## Enable access to Y: to admin console
+Open regedit<br />
+If not present create the DWORD value HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\EnableLinkedConnections<br />
+Set the value to 1<br />
+reboot your machine
+
 ## Install software required for testing Geoscience Analyst
 ### ioGAS
 Y:\Shared\Installers, Egnyte & VOIP How To Docs\_Installers\ioGas\6.0\ 64 bits installer<br />
