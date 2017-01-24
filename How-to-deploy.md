@@ -59,3 +59,5 @@ Create a task that runs the sikulibot.py script every 10 minutes<br />
 ![](https://github.com/lotfimira/Sikuli-Bot/blob/master/doc/sikuli_bot_2.png)
 ![](https://github.com/lotfimira/Sikuli-Bot/blob/master/doc/sikuli_bot_3.png)
 ![](https://github.com/lotfimira/Sikuli-Bot/blob/master/doc/sikuli_bot_4.png)
+
+DONE!
