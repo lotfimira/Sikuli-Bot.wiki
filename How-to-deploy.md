@@ -52,4 +52,7 @@ A recent development build. FULL INSTALLER.<br />
 Y:\Shared\Scratch\_Autobuild\Insight<br />
 The Sikuli-Bot only test the patch installers to save time. Which is why you have to install the full installer once.
 
-
+## Create a task to run the Sikuli Bot script
+Open Windows "Task Scheduler"<br />
+Create a task that runs the sikulibot.py script every 10 minutes
+![](https://www.dropbox.com/s/42t2tj2bscy7857/sikuli_bot_1.png?dl=0)
