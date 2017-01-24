@@ -54,5 +54,8 @@ The Sikuli-Bot only test the patch installers to save time. Which is why you hav
 
 ## Create a task to run the Sikuli Bot script
 Open Windows "Task Scheduler"<br />
-Create a task that runs the sikulibot.py script every 10 minutes
+Create a task that runs the sikulibot.py script every 10 minutes<br />
 ![](https://github.com/lotfimira/Sikuli-Bot/blob/master/doc/sikuli_bot_1.png)
+![](https://github.com/lotfimira/Sikuli-Bot/blob/master/doc/sikuli_bot_2.png)
+![](https://github.com/lotfimira/Sikuli-Bot/blob/master/doc/sikuli_bot_3.png)
+![](https://github.com/lotfimira/Sikuli-Bot/blob/master/doc/sikuli_bot_4.png)
