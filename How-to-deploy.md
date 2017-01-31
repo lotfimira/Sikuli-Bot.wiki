@@ -61,4 +61,7 @@ Create a task that runs the sikulibot.py script every 10 minutes<br />
 ![](https://github.com/lotfimira/Sikuli-Bot/blob/master/doc/sikuli_bot_4.png)
 
 Launch the task<br />
-DONE!
+
+## Prevent the computer from going into sleep mode after delay of inactivity
+
+## DONE!
